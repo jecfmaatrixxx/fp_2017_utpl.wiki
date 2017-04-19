@@ -7,6 +7,7 @@ Requisitos del sistema Windows ¿Cómo puedo descargar e instalar Java en un equ
 Verificar el tipo de Sistema que tenga su ordenador.
 
 Nota: la instalación de Java necesita que pueda acceder a Windows como administrador en su computadora.
+
 **Descarga**
 
 Vaya a la página de descarga del manual. "https://www.java.com/es/download/manual.jsp"
@@ -22,6 +23,7 @@ Vaya a la página de descarga del manual. "https://www.java.com/es/download/manu
 ![](http://s2.subirimagenes.com/imagen/previo/thump_97215401.png)
 
 **Instalación**
+
 Se recomienda, antes de proceder con la instalación en línea, desactivar el cortafuegos de Internet. En algunos casos, la configuración del cortafuegos predeterminado se establece para rechazar todas las instalaciones automáticas o en línea, como la instalación en línea de Java. Si el cortafuegos no se configura correctamente, podría impedir la operación de descarga/instalación de Java en determinadas circunstancias. Consulte las instrucciones del manual específico del cortafuegos de Internet para desactivarlo.
 
 Haga doble clic en el archivo guardado para iniciar el proceso de instalación.
@@ -35,6 +37,7 @@ Se iniciará el proceso de instalación. Haga clic en el botón Instalar para ac
 Descargamos desde python.org/releases la versión ‘Windows X86-64 MSI Installer’ (Última versión estable de Python para Windows hasta la fecha). Una vez descargado, hacemos doble-click en el instalador y aceptamos todas la condiciones del instalador, no hay que preocuparnos por configuraciones avanzadas, el instalador es sencillo de usar. Una vez finalizada la instalación, ya deberíamos tener Python corriendo en nuestro sistema.
 
 **Configuración de Python**
+
 1. Ve a Equipo y, debajo de la barra de menús, haz click en Propiedades de sistema.
 1. Ahora ve a Configuración avanzada del sistema, a la izquierda.
 1. Te saldrá una ventana como la de la siguiente imagen. Ve al botón Variables de entorno... y haz click sobre él.
@@ -54,6 +57,7 @@ Requisitos del sistema Linux Consulte las configuraciones del sistema compatible
 Nota: Para descargar otros tipos de Java de Linux, consulte Java para Ubuntu, Java para Fedora
 
 **Descarga**
+
 Este procedimiento instala Java Runtime Environment (JRE) para plataformas Linux basadas en RPM, como Red Hat y SuSE, mediante un archivo binario RPM (.rpm) en la ubicación del sistema. Debe ser un usuario raíz para realizar esta instalación.
 
 1. Vaya a "http://java.com" y haga clic en el botón Descargar.
@@ -61,6 +65,7 @@ Este procedimiento instala Java Runtime Environment (JRE) para plataformas Linux
 1. Descargue y compruebe el tamaño del archivo de descarga para asegurarse de que ha descargado el paquete de software completo y que éste no está dañado. Antes de descargar el archivo, consulte su tamaño en bytes indicado en la página de descarga del sitio web. Una vez terminada la descarga, compare ese tamaño con el del archivo descargado para asegurarse de que son iguales.
 
 **Instalación**
+
 Java para plataformas Linux
 1. Cambie al directorio en el que desee efectuar la instalación. Escriba: cd nombre_ruta_acceso_directorio Por ejemplo, para instalar el software en el directorio /usr/java, escriba: cd /usr/java/
 
@@ -97,6 +102,7 @@ El archivo que descargue es Python-3.5.1.tar.xz , creamos una carpeta llamada py
 1. después de hacer todo esto vamos a ver si funciona escribimos ahi mismo  /usr/local/bin/python3.5
 
 **Configuración**
+
 1. Para convertirse en usuario raíz, ejecute el comando su e introduzca la contraseña del superusuario.
 
 1. Cambie al directorio en el que desee efectuar la instalación. Escriba: cd nombre_acceso_ruta_directorio Por ejemplo, para instalar el software en el directorio /usr/java/ , escriba: cd /usr/java
