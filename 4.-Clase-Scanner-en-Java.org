@@ -26,6 +26,7 @@ Se ha creado el objeto NombredeVariable asociado al teclado representado por Sys
 Una vez hecho esto podemos leer datos por teclado. 
 
 *Métodos Scanner*
+
 [[http://s2.subirimagenes.com/imagen/previo/thump_972544354.png]]
 
 
