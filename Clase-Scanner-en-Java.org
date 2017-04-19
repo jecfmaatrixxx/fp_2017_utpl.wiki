@@ -27,6 +27,6 @@ Una vez hecho esto podemos leer datos por teclado.
 
 *Referencias Bibliográficas.*
 
-*Aprendiendo Java (Elaborado por:WordPress ) Septiembre del 2010: [[https://principiosjava.wordpress.com/2010/09/02/clase-scanner-en-java/ ]]
+* Aprendiendo Java (Elaborado por:WordPress ) Septiembre del 2010: [[https://principiosjava.wordpress.com/2010/09/02/clase-scanner-en-java/ ]]
 
-*Programación Java (Autor: Enrique García Hernández) 16 de julio de 2013: [[http://puntocomnoesunlenguaje.blogspot.com/2012/08/java-scanner.html]]
+* Programación Java (Autor: Enrique García Hernández) 16 de julio de 2013: [[http://puntocomnoesunlenguaje.blogspot.com/2012/08/java-scanner.html]]
