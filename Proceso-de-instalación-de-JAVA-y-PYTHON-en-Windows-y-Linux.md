@@ -1,4 +1,4 @@
-**PROCESO DE INSTALACIÓN EN WINDOWS (Java)**
+**1.1 PROCESO DE INSTALACIÓN EN WINDOWS (Java)**
 
 
 
@@ -32,7 +32,7 @@ Se iniciará el proceso de instalación. Haga clic en el botón Instalar para ac
 
 ![](https://www.java.com/ga/images/es/java_welcome.jpg)
 
-**PROCESO DE INSTALACIÓN EN WINDOWS (Python)**
+**1.2 PROCESO DE INSTALACIÓN EN WINDOWS (Python)**
 
 Descargamos desde python.org/releases la versión ‘Windows X86-64 MSI Installer’ (Última versión estable de Python para Windows hasta la fecha). Una vez descargado, hacemos doble-click en el instalador y aceptamos todas la condiciones del instalador, no hay que preocuparnos por configuraciones avanzadas, el instalador es sencillo de usar. Una vez finalizada la instalación, ya deberíamos tener Python corriendo en nuestro sistema.
 
@@ -48,7 +48,7 @@ Descargamos desde python.org/releases la versión ‘Windows X86-64 MSI Installe
 1. Ahora solo tienes que copiar y pegar ese texto al final del cuadro Valor de la variable, que vimos antes (recuerda, seguido de un punto y coma -;-).
 1. Y el último paso es que vuelvas a pegar, detrás de otro punto y coma, esa misma ruta que tienes copiada en el portapapeles más el texto "\Scripts", como se ve en la imagen.
 
-**PROCESO DE INSTALACIÓN EN LINUX (Java)**
+**2.1 PROCESO DE INSTALACIÓN EN LINUX (Java)**
 
 
 
@@ -76,7 +76,7 @@ Java para plataformas Linux
 
 1. Suprima el archivo .tar.gz si desea ahorrar espacio en el disco.
 
-**PROCESO DE INSTALACIÓN EN LINUX (Python)**
+**2.2 PROCESO DE INSTALACIÓN EN LINUX (Python)**
 
 
 **Descarga**
