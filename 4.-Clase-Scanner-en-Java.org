@@ -25,7 +25,7 @@ Si el dispositivo de entrada es el teclado escribiremos:
 Se ha creado el objeto NombredeVariable asociado al teclado representado por System.in
 Una vez hecho esto podemos leer datos por teclado. 
 
-**Métodos Scanner**
+*Métodos Scanner*
 [[http://s2.subirimagenes.com/imagen/previo/thump_972544354.png]]
 
 
