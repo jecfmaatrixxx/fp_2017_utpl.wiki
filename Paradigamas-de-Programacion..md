@@ -15,6 +15,7 @@ También se asocian a un determinado estilo de programación Los lenguajes de pr
 Aunque existe algún otro paradigma de programación, los más conocidos son los siguientes:
 
 **Paradigma Imperativo**
+
 Es el paradigma de programación que más se ha utilizado en el pasado. Muchos comenzamos a programar bajo este paradigma. Lo soportan lenguajes como ‘C++’, ’VISUAL BASIC’ o ‘Pascal’.
 
 
@@ -25,9 +26,11 @@ Es el paradigma de programación que más se ha utilizado en el pasado. Muchos c
 * Es el estándar ‘de facto’.
 
 **Paradigma de la Programación Orientada a Objetos**
+
 Es quizás el paradigma de programación más utilizado y el que mas éxito tiene a día de hoy. Gracias a que es un paradigma que se acerca al mundo real y nos permite aumentar la comprensibilidad de los problemas. Este paradigma de programación lo soportan lenguajes como ‘C++’, ‘Java’ y ‘C#’.
 
 **Paradigma de Programación Funcional**
+
 Paradigma de programación basada en la utilización de funciones aritméticas que no manejan datos mutables o estados. Este paradigma lo soportan lenguajes como ‘Haskell’ y ‘Lisp’.
 
 * Basado en los modelos de cómputo cálculo lambda (Lisp, Scheme) y lógica combinatoria (familia ML, Haskell)
@@ -51,10 +54,12 @@ Paradigma de programación basada en la utilización de funciones aritméticas q
 
     `Evaluación perezosa (estruct. de datos infinitas)`
 
-** Paradigma de la programación orientada a Aspectos**
+**Paradigma de la programación orientada a Aspectos**
+
 Este es un paradigma de programación relativamente nuevo, que incluye como característica el concepto de “Aspecto” que pretende dar una determinada funcionalidad al sistema; separando esta funcionalidad del sistemas, con el fin de aumentar la modularidad. Este nuevo paradigma de programación lo soporta el lenguaje de programación ‘AspectJ’.
 
 **Paradigma de Programación Lógica**
+
 Es un paradigma de programación que se basa en el concepto de función. Es un paradigma muy orientado a las matemáticas. Este paradigma lo soportan lenguajes como ‘Prolog’.
 
 * Basado en la lógica de predicados de primer orden
@@ -63,6 +68,7 @@ Es un paradigma de programación que se basa en el concepto de función. Es un p
 * La ejecución consiste en la resolución de un problema de decisión, los resultados se obtienen mediante la instanciación de las variables libres.
 
 **REFERENCIAS BIBLIOGRÁFICAS**
+
 * Jarroba.com (autor: Ricardo Moya) 09/06/2012.- https://jarroba.com/paradigmas-de-programacion/ 
 
 * Infor.uva.es (autor: César Vaca Rodriguez) 11/04/2011.- https://www.infor.uva.es/~cvaca/asigs/docpar/intro.pdf
